@@ -24,7 +24,7 @@ of a vehicle.  Use this script AT YOUR OWN RISK.
 LICENSE - GNU GPLv3 https://www.gnu.org/licenses/gpl-3.0.en.html
 
 Concept first presented during this live stream:
-https://www.youtube.com/watch?v=UdXGXjigxAo&t=7155s
+https://www.yt.com/watch?v=UdXGXjigxAo&t=7155s
 Credit to @ktrussell for the idea and discussion!
 ------------------------------------------------------------------------------]]
 
